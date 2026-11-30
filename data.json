@@ -1,37 +1,37 @@
 {
-  "last_updated": "2026-11-30 16:51:55",
+  "last_updated": "2026-12-01 06:02:04",
   "market": {
-    "confidence_score": 95,
-    "spy_status": "漲 (+1.73%)",
-    "qqq_status": "漲 (+2.57%)",
+    "confidence_score": 72,
+    "spy_status": "漲 (+0.25%)",
+    "qqq_status": "漲 (+1.16%)",
     "vix_val": "18.00",
-    "session": "休市 (Closed)"
+    "session": "盤後交易 (After-Hours)"
   },
   "tonight_trades": [
     {
-      "ticker": "TSLA",
-      "strategy": "盤前動量 / $398.85",
+      "ticker": "GOOGL",
+      "strategy": "盤前動量 / $294.05",
       "conviction": "80/100"
     },
     {
-      "ticker": "AMZN",
-      "strategy": "盤前動量 / $255.05",
+      "ticker": "TSLA",
+      "strategy": "盤前動量 / $412.00",
       "conviction": "80/100"
     },
     {
       "ticker": "AMD",
-      "strategy": "盤前動量 / $422.90",
+      "strategy": "盤前動量 / $429.35",
       "conviction": "80/100"
     }
   ],
   "long_term_picks": [
     {
-      "ticker": "TSLA",
+      "ticker": "GOOGL",
       "reason": "盤前強勢領漲",
       "score": 80
     },
     {
-      "ticker": "AMZN",
+      "ticker": "TSLA",
       "reason": "盤前強勢領漲",
       "score": 80
     },
@@ -41,77 +41,88 @@
       "score": 80
     }
   ],
-  "avoid_list": [],
-  "top_10_recommendations": [
-    {
-      "ticker": "TSLA",
-      "price": 400.0,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 0.74
-    },
+  "avoid_list": [
     {
       "ticker": "AAPL",
-      "price": 358.54,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 0.45
-    },
-    {
-      "ticker": "COST",
-      "price": 1097.81,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 0.52
-    },
-    {
-      "ticker": "META",
-      "price": 628.96,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.64
-    },
-    {
-      "ticker": "PLTR",
-      "price": 172.17,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.59
-    },
-    {
-      "ticker": "QCOM",
-      "price": 179.27,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.62
-    },
-    {
-      "ticker": "AMZN",
-      "price": 254.12,
-      "score": 30,
-      "signal": "Watch",
-      "volume_ratio": 0.52
-    },
-    {
-      "ticker": "NVDA",
-      "price": 150.49,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 0.52
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
     },
     {
       "ticker": "MSFT",
-      "price": 492.85,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 0.43
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
+    }
+  ],
+  "top_10_recommendations": [
+    {
+      "ticker": "TSLA",
+      "price": 413.73,
+      "score": 100,
+      "signal": "Strong Buy",
+      "volume_ratio": 1.27
+    },
+    {
+      "ticker": "AAPL",
+      "price": 354.0,
+      "score": 100,
+      "signal": "Strong Buy",
+      "volume_ratio": 1.22
+    },
+    {
+      "ticker": "COST",
+      "price": 1079.73,
+      "score": 100,
+      "signal": "Strong Buy",
+      "volume_ratio": 1.62
+    },
+    {
+      "ticker": "AMZN",
+      "price": 258.74,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 0.91
     },
     {
       "ticker": "GOOGL",
-      "price": 274.96,
-      "score": 0,
+      "price": 295.16,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.74
+    },
+    {
+      "ticker": "QCOM",
+      "price": 170.73,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.44
+    },
+    {
+      "ticker": "META",
+      "price": 633.47,
+      "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.57
+      "volume_ratio": 1.13
+    },
+    {
+      "ticker": "PLTR",
+      "price": 168.39,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.16
+    },
+    {
+      "ticker": "INTC",
+      "price": 59.2,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.88
+    },
+    {
+      "ticker": "MSFT",
+      "price": 487.2,
+      "score": 30,
+      "signal": "Watch",
+      "volume_ratio": 1.35
     }
   ]
 }
