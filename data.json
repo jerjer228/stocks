@@ -1,49 +1,44 @@
 {
-  "last_updated": "2026-12-02 16:31:33",
+  "last_updated": "2026-12-03 18:41:05",
   "market": {
-    "confidence_score": 85,
-    "spy_status": "漲 (+0.61%)",
-    "qqq_status": "漲 (+1.35%)",
+    "confidence_score": 38,
+    "spy_status": "跌 (-0.28%)",
+    "qqq_status": "跌 (-0.09%)",
     "vix_val": "18.00",
-    "session": "休市 (Closed)"
+    "session": "盤前交易 (Pre-Market)"
   },
   "tonight_trades": [
     {
       "ticker": "AMD",
-      "strategy": "盤前動量 / $459.56",
-      "conviction": "80/100"
+      "strategy": "盤前動量 / $460.51",
+      "conviction": "60/100"
     },
     {
-      "ticker": "NVDA",
-      "strategy": "盤前動量 / $156.75",
-      "conviction": "80/100"
+      "ticker": "AAPL",
+      "strategy": "盤前觀望 / $348.62",
+      "conviction": "65/100"
     },
     {
-      "ticker": "TSLA",
-      "strategy": "盤前動量 / $423.10",
-      "conviction": "80/100"
+      "ticker": "META",
+      "strategy": "盤前觀望 / $637.15",
+      "conviction": "65/100"
     }
   ],
   "long_term_picks": [
     {
       "ticker": "AMD",
       "reason": "盤前強勢領漲",
-      "score": 80
-    },
-    {
-      "ticker": "NVDA",
-      "reason": "盤前強勢領漲",
-      "score": 80
-    },
-    {
-      "ticker": "TSLA",
-      "reason": "盤前強勢領漲",
-      "score": 80
+      "score": 60
     }
   ],
   "avoid_list": [
     {
-      "ticker": "MSFT",
+      "ticker": "GOOGL",
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
+    },
+    {
+      "ticker": "NVDA",
       "reason": "盤前走弱破位",
       "risk_level": "高風險"
     }
@@ -51,73 +46,73 @@
   "top_10_recommendations": [
     {
       "ticker": "TSLA",
-      "price": 424.46,
+      "price": 424.59,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.98
-    },
-    {
-      "ticker": "AAPL",
-      "price": 351.19,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 0.78
+      "volume_ratio": 0.73
     },
     {
       "ticker": "AMZN",
-      "price": 262.48,
+      "price": 262.47,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 1.14
+      "volume_ratio": 1.13
     },
     {
       "ticker": "COST",
-      "price": 1077.06,
+      "price": 1090.29,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 1.06
+      "volume_ratio": 0.86
     },
     {
       "ticker": "META",
-      "price": 647.97,
+      "price": 646.3,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.89
+      "volume_ratio": 0.72
     },
     {
       "ticker": "GOOGL",
-      "price": 299.98,
+      "price": 291.63,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 1.06
+      "volume_ratio": 0.9
     },
     {
       "ticker": "PLTR",
-      "price": 180.55,
+      "price": 183.84,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 1.08
+      "volume_ratio": 0.77
     },
     {
       "ticker": "INTC",
-      "price": 62.54,
+      "price": 60.5,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.76
+      "volume_ratio": 0.7
     },
     {
       "ticker": "AVGO",
-      "price": 341.86,
+      "price": 340.36,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.81
+      "volume_ratio": 0.54
     },
     {
-      "ticker": "QCOM",
-      "price": 170.67,
-      "score": 40,
+      "ticker": "AAPL",
+      "price": 350.95,
+      "score": 30,
       "signal": "Watch",
-      "volume_ratio": 0.66
+      "volume_ratio": 0.65
+    },
+    {
+      "ticker": "NVDA",
+      "price": 151.72,
+      "score": 0,
+      "signal": "Watch",
+      "volume_ratio": 0.55
     }
   ]
 }
