@@ -1,37 +1,47 @@
 {
-  "last_updated": "2026-12-07 09:26:54",
+  "last_updated": "2026-12-07 18:23:35",
   "market": {
-    "confidence_score": 25,
-    "spy_status": "跌 (-1.98%)",
-    "qqq_status": "跌 (-3.51%)",
+    "confidence_score": 85,
+    "spy_status": "漲 (+0.76%)",
+    "qqq_status": "漲 (+0.83%)",
     "vix_val": "18.00",
-    "session": "週末休市"
+    "session": "盤前交易 (Pre-Market)"
   },
   "tonight_trades": [
     {
-      "ticker": "AAPL",
-      "strategy": "盤前觀望 / $344.94",
-      "conviction": "65/100"
-    }
-  ],
-  "long_term_picks": [],
-  "avoid_list": [
+      "ticker": "GOOGL",
+      "strategy": "盤前動量 / $288.31",
+      "conviction": "80/100"
+    },
+    {
+      "ticker": "MSFT",
+      "strategy": "盤前動量 / $453.59",
+      "conviction": "80/100"
+    },
     {
       "ticker": "META",
-      "reason": "盤前走弱破位",
-      "risk_level": "高風險"
-    },
-    {
-      "ticker": "AMZN",
-      "reason": "盤前走弱破位",
-      "risk_level": "高風險"
-    },
-    {
-      "ticker": "GOOGL",
-      "reason": "盤前走弱破位",
-      "risk_level": "高風險"
+      "strategy": "盤前動量 / $625.55",
+      "conviction": "60/100"
     }
   ],
+  "long_term_picks": [
+    {
+      "ticker": "GOOGL",
+      "reason": "盤前強勢領漲",
+      "score": 80
+    },
+    {
+      "ticker": "MSFT",
+      "reason": "盤前強勢領漲",
+      "score": 80
+    },
+    {
+      "ticker": "META",
+      "reason": "盤前強勢領漲",
+      "score": 60
+    }
+  ],
+  "avoid_list": [],
   "top_10_recommendations": [
     {
       "ticker": "TSLA",
