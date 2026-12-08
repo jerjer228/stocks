@@ -1,117 +1,128 @@
 {
-  "last_updated": "2026-12-08 18:40:36",
+  "last_updated": "2026-12-09 06:05:31",
   "market": {
-    "confidence_score": 72,
-    "spy_status": "漲 (+0.40%)",
-    "qqq_status": "漲 (+0.55%)",
+    "confidence_score": 82,
+    "spy_status": "漲 (+0.54%)",
+    "qqq_status": "漲 (+0.99%)",
     "vix_val": "18.00",
-    "session": "盤前交易 (Pre-Market)"
+    "session": "盤後交易 (After-Hours)"
   },
   "tonight_trades": [
     {
-      "ticker": "AMD",
-      "strategy": "盤前動量 / $439.20",
+      "ticker": "MSFT",
+      "strategy": "盤前動量 / $471.56",
       "conviction": "80/100"
     },
     {
-      "ticker": "NVDA",
-      "strategy": "盤前動量 / $132.82",
+      "ticker": "AMZN",
+      "strategy": "盤前動量 / $258.97",
       "conviction": "80/100"
     },
     {
-      "ticker": "META",
-      "strategy": "盤前動量 / $657.55",
+      "ticker": "AAPL",
+      "strategy": "盤前動量 / $353.08",
       "conviction": "60/100"
     }
   ],
   "long_term_picks": [
     {
-      "ticker": "AMD",
+      "ticker": "MSFT",
       "reason": "盤前強勢領漲",
       "score": 80
     },
     {
-      "ticker": "NVDA",
+      "ticker": "AMZN",
       "reason": "盤前強勢領漲",
       "score": 80
     },
     {
-      "ticker": "META",
+      "ticker": "AAPL",
       "reason": "盤前強勢領漲",
       "score": 60
     }
   ],
-  "avoid_list": [],
-  "top_10_recommendations": [
-    {
-      "ticker": "COST",
-      "price": 1096.73,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 0.7
-    },
-    {
-      "ticker": "TSLA",
-      "price": 368.12,
-      "score": 60,
-      "signal": "Buy",
-      "volume_ratio": 2.17
-    },
-    {
-      "ticker": "META",
-      "price": 650.6,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.06
-    },
+  "avoid_list": [
     {
       "ticker": "GOOGL",
-      "price": 287.75,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.7
-    },
-    {
-      "ticker": "PLTR",
-      "price": 177.56,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.7
-    },
-    {
-      "ticker": "AAPL",
-      "price": 349.46,
-      "score": 30,
-      "signal": "Watch",
-      "volume_ratio": 0.72
-    },
-    {
-      "ticker": "AMZN",
-      "price": 255.26,
-      "score": 30,
-      "signal": "Watch",
-      "volume_ratio": 0.68
-    },
-    {
-      "ticker": "NVDA",
-      "price": 130.87,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 0.85
-    },
-    {
-      "ticker": "MSFT",
-      "price": 458.57,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 0.81
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
     },
     {
       "ticker": "AMD",
-      "price": 428.69,
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
+    }
+  ],
+  "top_10_recommendations": [
+    {
+      "ticker": "AAPL",
+      "price": 354.05,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 0.9
+    },
+    {
+      "ticker": "AMZN",
+      "price": 259.43,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 0.71
+    },
+    {
+      "ticker": "COST",
+      "price": 1085.86,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 0.63
+    },
+    {
+      "ticker": "META",
+      "price": 660.62,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.14
+    },
+    {
+      "ticker": "PLTR",
+      "price": 184.42,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.84
+    },
+    {
+      "ticker": "TSLA",
+      "price": 364.7,
+      "score": 30,
+      "signal": "Watch",
+      "volume_ratio": 1.18
+    },
+    {
+      "ticker": "NVDA",
+      "price": 129.86,
       "score": 0,
       "signal": "Watch",
-      "volume_ratio": 0.52
+      "volume_ratio": 0.61
+    },
+    {
+      "ticker": "MSFT",
+      "price": 476.88,
+      "score": 0,
+      "signal": "Watch",
+      "volume_ratio": 0.97
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 284.55,
+      "score": 0,
+      "signal": "Watch",
+      "volume_ratio": 0.82
+    },
+    {
+      "ticker": "AMD",
+      "price": 418.96,
+      "score": 0,
+      "signal": "Watch",
+      "volume_ratio": 0.49
     }
   ]
 }
