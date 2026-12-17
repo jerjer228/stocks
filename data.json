@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-18 03:22:01",
+  "last_updated": "2026-12-18 06:58:06",
   "market": {
     "confidence_score": 95,
-    "spy_status": "漲 (+2.72%)",
-    "qqq_status": "漲 (+3.62%)",
+    "spy_status": "漲 (+2.77%)",
+    "qqq_status": "漲 (+3.55%)",
     "vix_val": "18.00",
-    "session": "盤中交易 (Regular)"
+    "session": "盤後交易 (After-Hours)"
   },
   "tonight_trades": [
     {
       "ticker": "NVDA",
-      "strategy": "盤前動量 / $137.64",
+      "strategy": "盤前動量 / $135.57",
       "conviction": "80/100"
     },
     {
       "ticker": "AMD",
-      "strategy": "盤前動量 / $500.02",
+      "strategy": "盤前動量 / $495.20",
       "conviction": "80/100"
     },
     {
       "ticker": "GOOGL",
-      "strategy": "盤前動量 / $279.67",
+      "strategy": "盤前動量 / $278.48",
       "conviction": "80/100"
     }
   ],
@@ -44,74 +44,74 @@
   "avoid_list": [],
   "top_10_recommendations": [
     {
-      "ticker": "AMZN",
-      "price": 259.34,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.55
-    },
-    {
-      "ticker": "META",
-      "price": 705.24,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.71
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 279.67,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.49
-    },
-    {
-      "ticker": "AMD",
-      "price": 500.0,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.55
-    },
-    {
-      "ticker": "PLTR",
-      "price": 193.79,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.53
-    },
-    {
-      "ticker": "INTC",
-      "price": 57.9,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.54
-    },
-    {
       "ticker": "AVGO",
-      "price": 384.35,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.64
-    },
-    {
-      "ticker": "NFLX",
-      "price": 60.46,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.6
-    },
-    {
-      "ticker": "QCOM",
-      "price": 165.7,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.39
+      "price": 389.05,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.2
     },
     {
       "ticker": "ARM",
-      "price": 188.6,
+      "price": 192.6,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 2.04
+    },
+    {
+      "ticker": "AAPL",
+      "price": 328.73,
+      "score": 60,
+      "signal": "Buy",
+      "volume_ratio": 1.4
+    },
+    {
+      "ticker": "AMZN",
+      "price": 259.43,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 1.18
+      "volume_ratio": 1.09
+    },
+    {
+      "ticker": "META",
+      "price": 703.8,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.08
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 279.92,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.93
+    },
+    {
+      "ticker": "AMD",
+      "price": 507.18,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.9
+    },
+    {
+      "ticker": "PLTR",
+      "price": 194.8,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.98
+    },
+    {
+      "ticker": "INTC",
+      "price": 58.59,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.05
+    },
+    {
+      "ticker": "NFLX",
+      "price": 60.48,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.03
     }
   ]
 }
