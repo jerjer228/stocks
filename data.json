@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17 09:18:26",
+  "last_updated": "2026-12-17 15:37:33",
   "market": {
     "confidence_score": 91,
     "spy_status": "漲 (+1.40%)",
@@ -44,74 +44,74 @@
   "avoid_list": [],
   "top_10_recommendations": [
     {
+      "ticker": "NFLX",
+      "price": 59.6,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.29
+    },
+    {
+      "ticker": "ARM",
+      "price": 170.79,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.3
+    },
+    {
+      "ticker": "AAPL",
+      "price": 326.57,
+      "score": 60,
+      "signal": "Buy",
+      "volume_ratio": 1.29
+    },
+    {
       "ticker": "META",
-      "price": 657.72,
+      "price": 677.91,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.78
+      "volume_ratio": 0.86
     },
     {
-      "ticker": "PLTR",
-      "price": 177.96,
+      "ticker": "AMD",
+      "price": 454.45,
       "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.64
-    },
-    {
-      "ticker": "AVGO",
-      "price": 349.95,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.0
-    },
-    {
-      "ticker": "TSLA",
-      "price": 366.18,
-      "score": 30,
       "signal": "Watch",
       "volume_ratio": 0.87
     },
     {
-      "ticker": "AAPL",
-      "price": 327.68,
-      "score": 30,
-      "signal": "Watch",
-      "volume_ratio": 0.95
-    },
-    {
-      "ticker": "COST",
-      "price": 1011.81,
-      "score": 30,
-      "signal": "Watch",
-      "volume_ratio": 0.78
-    },
-    {
-      "ticker": "NVDA",
-      "price": 119.22,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 0.91
-    },
-    {
-      "ticker": "MSFT",
-      "price": 422.28,
-      "score": 0,
-      "signal": "Watch",
-      "volume_ratio": 1.13
-    },
-    {
-      "ticker": "AMZN",
-      "price": 250.87,
-      "score": 0,
+      "ticker": "PLTR",
+      "price": 182.96,
+      "score": 40,
       "signal": "Watch",
       "volume_ratio": 0.88
     },
     {
-      "ticker": "GOOGL",
-      "price": 262.57,
+      "ticker": "AVGO",
+      "price": 360.68,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.13
+    },
+    {
+      "ticker": "COST",
+      "price": 1013.51,
+      "score": 30,
+      "signal": "Watch",
+      "volume_ratio": 0.97
+    },
+    {
+      "ticker": "QCOM",
+      "price": 157.21,
+      "score": 30,
+      "signal": "Watch",
+      "volume_ratio": 1.23
+    },
+    {
+      "ticker": "TSLA",
+      "price": 363.56,
       "score": 0,
       "signal": "Watch",
-      "volume_ratio": 0.8
+      "volume_ratio": 0.75
     }
   ]
 }
