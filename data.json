@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-19 10:28:33",
+  "last_updated": "2026-12-19 16:26:46",
   "market": {
     "confidence_score": 91,
     "spy_status": "漲 (+1.83%)",
     "qqq_status": "漲 (+2.74%)",
     "vix_val": "18.00",
-    "session": "休市 (Closed)"
+    "session": "週末休市"
   },
   "tonight_trades": [
     {
@@ -44,74 +44,74 @@
   "avoid_list": [],
   "top_10_recommendations": [
     {
-      "ticker": "AVGO",
-      "price": 389.05,
+      "ticker": "TSLA",
+      "price": 393.33,
+      "score": 100,
+      "signal": "Strong Buy",
+      "volume_ratio": 1.52
+    },
+    {
+      "ticker": "AMZN",
+      "price": 264.38,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.97
+    },
+    {
+      "ticker": "META",
+      "price": 712.46,
       "score": 70,
       "signal": "Buy",
       "volume_ratio": 1.24
     },
     {
-      "ticker": "ARM",
-      "price": 192.6,
+      "ticker": "GOOGL",
+      "price": 282.49,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 2.06
-    },
-    {
-      "ticker": "AAPL",
-      "price": 328.73,
-      "score": 60,
-      "signal": "Buy",
-      "volume_ratio": 1.42
-    },
-    {
-      "ticker": "AMZN",
-      "price": 259.43,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.09
-    },
-    {
-      "ticker": "META",
-      "price": 703.8,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.08
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 279.92,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.96
-    },
-    {
-      "ticker": "AMD",
-      "price": 507.18,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 0.92
+      "volume_ratio": 1.54
     },
     {
       "ticker": "PLTR",
-      "price": 194.8,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.0
+      "price": 204.26,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.98
     },
     {
       "ticker": "INTC",
-      "price": 58.59,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.09
+      "price": 58.8,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.38
+    },
+    {
+      "ticker": "AVGO",
+      "price": 391.05,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 2.64
     },
     {
       "ticker": "NFLX",
-      "price": 60.48,
-      "score": 40,
-      "signal": "Watch",
-      "volume_ratio": 1.04
+      "price": 61.53,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 2.04
+    },
+    {
+      "ticker": "QCOM",
+      "price": 168.85,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.89
+    },
+    {
+      "ticker": "SMCI",
+      "price": 26.06,
+      "score": 70,
+      "signal": "Buy",
+      "volume_ratio": 1.23
     }
   ]
 }
