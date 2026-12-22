@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 09:01:41",
+  "last_updated": "2026-12-22 15:33:59",
   "market": {
     "confidence_score": 52,
     "spy_status": "漲 (+0.43%)",
@@ -51,73 +51,73 @@
   "top_10_recommendations": [
     {
       "ticker": "TSLA",
-      "price": 393.33,
-      "score": 100,
-      "signal": "Strong Buy",
-      "volume_ratio": 1.52
-    },
-    {
-      "ticker": "AMZN",
-      "price": 264.38,
+      "price": 391.54,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 1.97
+      "volume_ratio": 0.74
     },
     {
       "ticker": "META",
-      "price": 712.46,
+      "price": 722.49,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 1.24
-    },
-    {
-      "ticker": "GOOGL",
-      "price": 282.49,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 1.54
-    },
-    {
-      "ticker": "PLTR",
-      "price": 204.26,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 1.98
-    },
-    {
-      "ticker": "INTC",
-      "price": 58.8,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 1.38
+      "volume_ratio": 0.92
     },
     {
       "ticker": "AVGO",
-      "price": 391.05,
+      "price": 399.79,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 2.64
+      "volume_ratio": 0.79
+    },
+    {
+      "ticker": "NVDA",
+      "price": 141.44,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.75
+    },
+    {
+      "ticker": "AMZN",
+      "price": 269.62,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.95
+    },
+    {
+      "ticker": "GOOGL",
+      "price": 290.16,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.01
+    },
+    {
+      "ticker": "AMD",
+      "price": 504.94,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.66
+    },
+    {
+      "ticker": "PLTR",
+      "price": 207.04,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.03
+    },
+    {
+      "ticker": "INTC",
+      "price": 59.2,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 0.73
     },
     {
       "ticker": "NFLX",
-      "price": 61.53,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 2.04
-    },
-    {
-      "ticker": "QCOM",
-      "price": 168.85,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 1.89
-    },
-    {
-      "ticker": "SMCI",
-      "price": 26.06,
-      "score": 70,
-      "signal": "Buy",
-      "volume_ratio": 1.23
+      "price": 63.07,
+      "score": 40,
+      "signal": "Watch",
+      "volume_ratio": 1.08
     }
   ]
 }
