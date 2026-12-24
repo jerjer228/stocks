@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-24 08:54:41",
+  "last_updated": "2026-12-24 15:06:05",
   "market": {
     "confidence_score": 95,
-    "spy_status": "漲 (+0.73%)",
-    "qqq_status": "漲 (+0.87%)",
+    "spy_status": "漲 (+0.74%)",
+    "qqq_status": "漲 (+0.90%)",
     "vix_val": "18.00",
-    "session": "盤後交易 (After-Hours)"
+    "session": "休市 (Closed)"
   },
   "tonight_trades": [
     {
       "ticker": "NVDA",
-      "strategy": "盤前動量 / $139.70",
+      "strategy": "盤前動量 / $139.54",
       "conviction": "80/100"
     },
     {
       "ticker": "AMD",
-      "strategy": "盤前觀望 / $482.62",
+      "strategy": "盤前觀望 / $482.70",
       "conviction": "65/100"
     },
     {
       "ticker": "MSFT",
-      "strategy": "盤前觀望 / $460.75",
+      "strategy": "盤前觀望 / $461.30",
       "conviction": "65/100"
     }
   ],
@@ -45,7 +45,7 @@
       "price": 273.24,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.53
+      "volume_ratio": 0.54
     },
     {
       "ticker": "META",
@@ -59,21 +59,21 @@
       "price": 207.83,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.89
+      "volume_ratio": 0.92
     },
     {
       "ticker": "AVGO",
       "price": 399.65,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.51
+      "volume_ratio": 0.52
     },
     {
       "ticker": "NVDA",
       "price": 140.81,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.71
+      "volume_ratio": 0.72
     },
     {
       "ticker": "MSFT",
@@ -87,7 +87,7 @@
       "price": 289.42,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.51
+      "volume_ratio": 0.56
     },
     {
       "ticker": "AMD",
