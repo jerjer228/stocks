@@ -1,26 +1,26 @@
 {
-  "last_updated": "2026-12-25 04:28:59",
+  "last_updated": "2026-12-25 08:37:04",
   "market": {
-    "confidence_score": 83,
+    "confidence_score": 85,
     "spy_status": "漲 (+0.61%)",
-    "qqq_status": "漲 (+0.19%)",
+    "qqq_status": "漲 (+0.24%)",
     "vix_val": "18.00",
-    "session": "盤中交易 (Regular)"
+    "session": "盤後交易 (After-Hours)"
   },
   "tonight_trades": [
     {
-      "ticker": "AAPL",
-      "strategy": "盤前觀望 / $345.87",
-      "conviction": "65/100"
-    },
-    {
       "ticker": "META",
-      "strategy": "盤前觀望 / $736.00",
+      "strategy": "盤前觀望 / $736.25",
       "conviction": "65/100"
     },
     {
-      "ticker": "GOOGL",
-      "strategy": "盤前觀望 / $291.72",
+      "ticker": "AAPL",
+      "strategy": "盤前觀望 / $345.53",
+      "conviction": "65/100"
+    },
+    {
+      "ticker": "MSFT",
+      "strategy": "盤前觀望 / $465.23",
       "conviction": "65/100"
     }
   ],
@@ -38,7 +38,7 @@
       "price": 393.52,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.4
+      "volume_ratio": 0.41
     },
     {
       "ticker": "AMZN",
@@ -59,7 +59,7 @@
       "price": 208.16,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.38
+      "volume_ratio": 0.4
     },
     {
       "ticker": "AVGO",
@@ -101,7 +101,7 @@
       "price": 481.1,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.36
+      "volume_ratio": 0.37
     }
   ]
 }
