@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-26 04:25:58",
+  "last_updated": "2026-12-26 08:25:09",
   "market": {
     "confidence_score": 85,
     "spy_status": "漲 (+0.61%)",
     "qqq_status": "漲 (+0.24%)",
     "vix_val": "18.00",
-    "session": "盤中交易 (Regular)"
+    "session": "盤後交易 (After-Hours)"
   },
   "tonight_trades": [
     {
