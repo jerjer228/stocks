@@ -1,31 +1,42 @@
 {
-  "last_updated": "2026-12-29 07:54:56",
+  "last_updated": "2026-12-29 14:11:20",
   "market": {
-    "confidence_score": 45,
-    "spy_status": "跌 (-0.18%)",
-    "qqq_status": "跌 (-0.11%)",
+    "confidence_score": 44,
+    "spy_status": "跌 (-0.21%)",
+    "qqq_status": "跌 (-0.13%)",
     "vix_val": "18.00",
-    "session": "盤後交易 (After-Hours)"
+    "session": "休市 (Closed)"
   },
   "tonight_trades": [
     {
       "ticker": "AMD",
-      "strategy": "盤前觀望 / $484.13",
-      "conviction": "65/100"
+      "strategy": "盤前動量 / $485.25",
+      "conviction": "60/100"
     },
     {
       "ticker": "NVDA",
-      "strategy": "盤前觀望 / $141.85",
+      "strategy": "盤前觀望 / $141.81",
       "conviction": "65/100"
     },
     {
       "ticker": "AMZN",
-      "strategy": "盤前觀望 / $274.10",
+      "strategy": "盤前觀望 / $273.99",
       "conviction": "65/100"
     }
   ],
-  "long_term_picks": [],
+  "long_term_picks": [
+    {
+      "ticker": "AMD",
+      "reason": "盤前強勢領漲",
+      "score": 60
+    }
+  ],
   "avoid_list": [
+    {
+      "ticker": "META",
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
+    },
     {
       "ticker": "TSLA",
       "reason": "盤前走弱破位",
@@ -45,7 +56,7 @@
       "price": 274.04,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.52
+      "volume_ratio": 0.53
     },
     {
       "ticker": "META",
@@ -59,14 +70,14 @@
       "price": 206.82,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.62
+      "volume_ratio": 0.69
     },
     {
       "ticker": "AVGO",
       "price": 404.12,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.45
+      "volume_ratio": 0.47
     },
     {
       "ticker": "NVDA",
@@ -94,7 +105,7 @@
       "price": 290.16,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.49
+      "volume_ratio": 0.5
     },
     {
       "ticker": "AMD",
