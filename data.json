@@ -1,31 +1,36 @@
 {
-  "last_updated": "2026-12-31 06:54:32",
+  "last_updated": "2026-12-31 11:27:23",
   "market": {
     "confidence_score": 15,
-    "spy_status": "跌 (-0.82%)",
-    "qqq_status": "跌 (-0.69%)",
+    "spy_status": "跌 (-0.87%)",
+    "qqq_status": "跌 (-0.72%)",
     "vix_val": "18.00",
-    "session": "盤後交易 (After-Hours)"
+    "session": "休市 (Closed)"
   },
   "tonight_trades": [
     {
       "ticker": "TSLA",
-      "strategy": "盤前觀望 / $386.95",
+      "strategy": "盤前觀望 / $386.60",
       "conviction": "65/100"
     },
     {
       "ticker": "MSFT",
-      "strategy": "盤前觀望 / $462.01",
+      "strategy": "盤前觀望 / $461.75",
       "conviction": "65/100"
     },
     {
       "ticker": "AMZN",
-      "strategy": "盤前觀望 / $271.97",
+      "strategy": "盤前觀望 / $271.76",
       "conviction": "65/100"
     }
   ],
   "long_term_picks": [],
   "avoid_list": [
+    {
+      "ticker": "AMD",
+      "reason": "盤前走弱破位",
+      "risk_level": "高風險"
+    },
     {
       "ticker": "META",
       "reason": "盤前走弱破位",
@@ -43,21 +48,21 @@
       "price": 212.92,
       "score": 100,
       "signal": "Strong Buy",
-      "volume_ratio": 1.21
+      "volume_ratio": 1.22
     },
     {
       "ticker": "AMZN",
       "price": 271.84,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.66
+      "volume_ratio": 0.68
     },
     {
       "ticker": "META",
       "price": 705.19,
       "score": 70,
       "signal": "Buy",
-      "volume_ratio": 0.8
+      "volume_ratio": 0.88
     },
     {
       "ticker": "AVGO",
@@ -71,7 +76,7 @@
       "price": 387.54,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.62
+      "volume_ratio": 0.63
     },
     {
       "ticker": "NVDA",
@@ -85,7 +90,7 @@
       "price": 462.17,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.6
+      "volume_ratio": 0.62
     },
     {
       "ticker": "AMD",
@@ -99,7 +104,7 @@
       "price": 62.28,
       "score": 40,
       "signal": "Watch",
-      "volume_ratio": 0.67
+      "volume_ratio": 0.69
     },
     {
       "ticker": "ARM",
