@@ -1,11 +1,11 @@
 {
-  "last_updated": "2027-01-01 14:55:50",
+  "last_updated": "2027-01-01 23:39:05",
   "market": {
     "confidence_score": 16,
     "spy_status": "跌 (-0.97%)",
     "qqq_status": "跌 (-1.15%)",
     "vix_val": "18.00",
-    "session": "休市 (Closed)"
+    "session": "盤中交易 (Regular)"
   },
   "tonight_trades": [
     {
